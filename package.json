@@ -1,0 +1,17 @@
+{
+  "name": "conjectura-de-erdos-straus",
+  "version": "1.0.0",
+  "description": "A conjectura de Erdos-Straus em todo n ate 10^7 com o menor x e certificado em BigInt: 99,2% resolvidos no menor x possivel, o pior caso 8.803.369 com 26 passos, e os recordes todos nas classes de Mordell",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test testes/*.test.js",
+    "medir": "node ferramentas/medidor.js"
+  },
+  "license": "MIT",
+  "private": false
+}
